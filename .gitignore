@@ -1,0 +1,13 @@
+/rasp-core/.cargo
+/rasp-core/target
+/rasp-core/retain-symbols.txt
+/rasp-core/version-script.txt
+
+/app/src/main/jniLibs
+
+/.gradle
+/.idea
+/.kotlin
+/build
+
+local.properties

@@ -1,0 +1,9 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+id results_text
+id status_text
+layout activity_main
+string app_name
+style Theme.RASPTest

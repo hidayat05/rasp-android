@@ -1,0 +1,9 @@
+com.example.rasp.app-pngs-0 /Users/ditd21180/Downloads/rasp-android/app/build/generated/res/pngs/debug
+com.example.rasp.app-resValues-1 /Users/ditd21180/Downloads/rasp-android/app/build/generated/res/resValues/debug
+com.example.rasp.app-updated_navigation_xml-2 /Users/ditd21180/Downloads/rasp-android/app/build/generated/updated_navigation_xml/debug
+com.example.rasp.app-packageDebugResources-3 /Users/ditd21180/Downloads/rasp-android/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.rasp.app-packageDebugResources-4 /Users/ditd21180/Downloads/rasp-android/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.rasp.app-debug-5 /Users/ditd21180/Downloads/rasp-android/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.rasp.app-debug-6 /Users/ditd21180/Downloads/rasp-android/app/src/debug/res
+com.example.rasp.app-main-7 /Users/ditd21180/Downloads/rasp-android/app/src/main/res
+gradleHome-0 /Users/ditd21180/.gradle
